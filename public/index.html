@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090912" />
+  <title>PodcastCreator AI — Your Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark"><i></i><i></i><i></i></span><span>podcast<span class="brand-light">creator</span><small>AI STUDIO</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span> Overview</button>
+        <button class="nav-item" data-page="create"><span class="nav-icon">✳</span> Create podcast <span class="nav-new">NEW</span></button>
+        <button class="nav-item" data-page="episodes"><span class="nav-icon">▤</span> My episodes</button>
+        <button class="nav-item" data-page="analytics"><span class="nav-icon">⌁</span> Analytics</button>
+      </nav>
+      <div class="workspace-label tools-label">STUDIO</div>
+      <nav class="nav">
+        <button class="nav-item" data-page="voices"><span class="nav-icon">◉</span> AI voices</button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-orb">✦</div><strong>Make every story<br>sound incredible.</strong><p>Your creative studio, powered by AI.</p><button class="upgrade-btn" data-page="create">Create an episode <span>↗</span></button></div>
+        <div class="profile"><div class="avatar">VK</div><div><strong>Creator workspace</strong><small>Free plan · Local demo</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="saved-label">All changes saved</span><button class="icon-btn" title="Notifications">♧</button><button class="top-avatar">VK</button></div>
+      </header>
+
+      <section class="page active-page" id="page-overview">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="spark">✦</span> YOUR CREATIVE COMMAND CENTER</div><h1>Good morning, creator<span class="purple">.</span></h1><p class="subheading">Turn your ideas into conversations worth listening to.</p></div><button class="primary-btn" data-page="create"><span>＋</span> Create new episode</button></div>
+        <div class="hero-panel cinematic-hero">
+          <div class="hero-video-bg" aria-hidden="true">
+            <video class="hero-bg-video is-active" id="heroVideoA" autoplay muted loop playsinline preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/82e7eb75-c65f-490a-99b5-f3d1cad54200.webp" disablepictureinpicture>
+              <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_104036_bd6924f6-3c8e-417e-8465-6d03c8c2e9e6.mp4" type="video/mp4">
+            </video>
+            <video class="hero-bg-video" id="heroVideoB" muted loop playsinline preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/82e7eb75-c65f-490a-99b5-f3d1cad54200.webp" disablepictureinpicture>
+              <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_104036_bd6924f6-3c8e-417e-8465-6d03c8c2e9e6.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="hero-copy cinematic-copy">
+            <div class="pill"><span class="pulse"></span> PODCASTCREATOR AI <span class="pill-divider">·</span> YOUR CREATIVE STUDIO</div>
+            <h2>Your voice.<br><em>Your story.</em></h2>
+            <p>Turn any idea into a podcast episode. Generate thoughtful scripts, shape natural conversations, and bring your stories to life with AI-powered voices.</p>
+            <div class="cinematic-ctas">
+              <button class="hero-btn" data-page="create">Create a podcast <span>↗</span></button>
+              <button class="hero-secondary" data-page="episodes">Explore episodes <span>↗</span></button>
+            </div>
+          </div>
+          <div class="hero-grid"></div>
+          <div class="cinematic-caption"><span class="equalizer"><b></b><b></b><b></b><b></b><b></b></span> IDEAS INTO SOUND</div>
+        </div>
+        <div class="section-heading"><div><h3>Your studio at a glance</h3><p>A little progress goes a long way.</p></div><span class="period">ALL TIME⌄</span></div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-top"><span>Total episodes</span><span class="stat-icon purple-icon">▤</span></div><div class="stat-value" id="statEpisodes">0</div><div class="stat-foot"><span class="trend">↗ Ready to grow</span><span>Created</span></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="stat-card"><div class="stat-top"><span>Scripts generated</span><span class="stat-icon blue-icon">✳</span></div><div class="stat-value" id="statScripts">0</div><div class="stat-foot"><span class="trend">✦ AI assisted</span><span>Scripts</span></div><div class="mini-bars blue-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="stat-card"><div class="stat-top"><span>Listening time</span><span class="stat-icon pink-icon">◷</span></div><div class="stat-value">0<span class="stat-unit"> min</span></div><div class="stat-foot"><span class="muted">Your audience journey</span><span>Minutes</span></div><div class="mini-bars pink-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="stat-card"><div class="stat-top"><span>Voice profiles</span><span class="stat-icon green-icon">◉</span></div><div class="stat-value">2</div><div class="stat-foot"><span class="trend">● Available</span><span>AI voices</span></div><div class="voice-avatars"><span>J</span><span>A</span><small>Ready to speak</small></div></div>
+        </div>
+        <div class="bottom-grid">
+          <div class="content-card recent-card"><div class="card-heading"><div><h3>Recent episodes</h3><p>Your latest creative work</p></div><button class="text-btn" data-page="episodes">View all ↗</button></div><div id="recentList" class="empty-state"><div class="empty-icon">♫</div><strong>Your first episode is waiting.</strong><p>Create a podcast and it will appear here.</p><button class="outline-btn" data-page="create">Create your first episode</button></div></div>
+          <div class="content-card quick-card"><div class="card-heading"><div><h3>Quick start</h3><p>Pick up where inspiration begins</p></div><span class="quick-spark">✦</span></div><button class="quick-action" data-page="create"><span class="quick-icon">✳</span><span><strong>Generate a script</strong><small>Turn any topic into a conversation</small></span><b>↗</b></button><button class="quick-action" data-page="voices"><span class="quick-icon blue-q">◉</span><span><strong>Explore AI voices</strong><small>Find the right sound for your show</small></span><b>↗</b></button><button class="quick-action" data-page="analytics"><span class="quick-icon pink-q">⌁</span><span><strong>View your analytics</strong><small>See how your studio is growing</small></span><b>↗</b></button></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-create">
+        <div class="page-title-row"><div><div class="eyebrow">THE CREATIVE STUDIO</div><h1>Create your next episode<span class="purple">.</span></h1><p class="subheading">Give your idea a voice. We'll help with the rest.</p></div><span class="step-badge"><span>01</span> CREATE</span></div>
+        <div class="create-layout">
+          <div class="content-card create-form">
+            <div class="form-section-title"><span class="number">01</span><div><h3>What's your episode about?</h3><p>Start with a topic, question, or big idea.</p></div></div>
+            <label for="topic">EPISODE TOPIC</label><textarea id="topic" placeholder="e.g. How artificial intelligence is changing the future of education..." maxlength="500"></textarea><div class="field-foot"><span>Be as specific or as curious as you like.</span><span id="charCount">0 / 500</span></div>
+            <div class="form-two"><div><label for="tone">CONVERSATION STYLE</label><select id="tone"><option>Conversational</option><option>Educational</option><option>Inspirational</option><option>Storytelling</option><option>Professional</option></select></div><div><label for="duration">EPISODE LENGTH</label><select id="duration"><option>3 minutes</option><option selected>5 minutes</option><option>10 minutes</option><option>15 minutes</option></select></div></div>
+            <label>HOST FORMAT</label><div class="host-options"><button class="host-option selected" data-host="Two hosts"><span class="host-symbol">♬</span><span><strong>Two hosts</strong><small>Natural conversation</small></span><i>✓</i></button><button class="host-option" data-host="Single host"><span class="host-symbol single">◉</span><span><strong>Solo host</strong><small>One clear voice</small></span><i>✓</i></button></div>
+            <button class="generate-btn" id="generateBtn" aria-label="Generate podcast script"><span>✦</span> Generate podcast script <b>↗</b></button><p class="secure-note">✧ Your idea stays in your workspace.</p>
+          </div>
+          <div class="content-card tips-card"><div class="tips-orb">✦</div><div class="eyebrow">A LITTLE CREATIVE MAGIC</div><h3>Great podcasts begin with a great question.</h3><p>Try a topic that sparks curiosity, solves a problem, or tells a story people want to hear.</p><div class="prompt-label">NEED A LITTLE INSPIRATION?</div><button class="idea-chip" data-topic="The future of artificial intelligence in everyday life">The future of AI in everyday life <span>↗</span></button><button class="idea-chip" data-topic="How to build better habits that actually last">Building habits that actually last <span>↗</span></button><button class="idea-chip" data-topic="The hidden science behind great music">The science behind great music <span>↗</span></button><div class="tip-bottom"><span>✧</span> Your voice. Your perspective. Your show.</div></div>
+        </div>
+        <div class="content-card script-card hidden" id="scriptCard"><div class="card-heading"><div><div class="eyebrow">YOUR AI-GENERATED DRAFT</div><h3 id="scriptTitle">Episode script</h3><p id="scriptMode">Ready for your creative touch.</p></div><div class="script-actions"><button class="outline-btn small" id="copyScript">Copy script</button><button class="outline-btn small" id="saveEpisode">Save episode</button></div></div><textarea id="scriptOutput" class="script-output"></textarea><div class="audio-toolbar"><div><strong>Bring your script to life</strong><small>Use your browser's built-in text-to-speech voice.</small></div><div class="audio-controls"><button class="play-btn" id="speakBtn">▶ Preview voice</button><button class="stop-btn" id="stopSpeak">■</button></div></div></div>
+      </section>
+
+      <section class="page" id="page-episodes">
+        <div class="page-title-row"><div><div class="eyebrow">YOUR CONTENT LIBRARY</div><h1>My episodes<span class="purple">.</span></h1><p class="subheading">Every idea you've turned into a conversation.</p></div><button class="primary-btn" data-page="create">＋ New episode</button></div>
+        <div class="content-card"><div class="card-heading"><div><h3>Episode library</h3><p id="episodeCount">0 episodes saved</p></div><input class="search-input" id="episodeSearch" placeholder="⌕  Search episodes..." /></div><div id="episodeList" class="empty-state"><div class="empty-icon">♫</div><strong>No episodes yet</strong><p>Your saved episodes will show up here.</p><button class="outline-btn" data-page="create">Create an episode</button></div></div>
+      </section>
+
+      <section class="page" id="page-analytics">
+        <div class="page-title-row"><div><div class="eyebrow">YOUR CREATOR INSIGHTS</div><h1>Analytics<span class="purple">.</span></h1><p class="subheading">A clearer picture of your creative momentum.</p></div><span class="step-badge">LIFETIME OVERVIEW</span></div>
+        <div class="stats-grid analytics-stats"><div class="stat-card"><div class="stat-top"><span>Episodes created</span><span class="stat-icon purple-icon">▤</span></div><div class="stat-value" id="analyticsEpisodes">0</div><div class="stat-foot"><span class="muted">Saved in your library</span></div></div><div class="stat-card"><div class="stat-top"><span>Words written</span><span class="stat-icon blue-icon">✎</span></div><div class="stat-value" id="analyticsWords">0</div><div class="stat-foot"><span class="muted">Across saved scripts</span></div></div><div class="stat-card"><div class="stat-top"><span>Estimated audio</span><span class="stat-icon pink-icon">◷</span></div><div class="stat-value" id="analyticsMinutes">0<span class="stat-unit"> min</span></div><div class="stat-foot"><span class="muted">At an average speaking pace</span></div></div></div>
+        <div class="content-card chart-card"><div class="card-heading"><div><h3>Your creation activity</h3><p>Episodes saved in your workspace</p></div><span class="period">ALL TIME</span></div><div class="chart" id="activityChart"><div class="chart-empty">Your activity chart will come to life as you create episodes.</div></div><div class="chart-legend"><span><i></i> Episodes created</span><small>Saved locally on this device</small></div></div>
+      </section>
+
+      <section class="page" id="page-voices">
+        <div class="page-title-row"><div><div class="eyebrow">FIND YOUR SOUND</div><h1>AI voices<span class="purple">.</span></h1><p class="subheading">Choose a voice that brings your story to life.</p></div><span class="step-badge">VOICE STUDIO</span></div>
+        <div class="voice-grid"><div class="content-card voice-card"><div class="voice-art voice-j">J</div><div class="voice-tag">WARM · CLEAR</div><h3>Jordan</h3><p>A friendly, confident voice for thoughtful conversations and explainers.</p><button class="voice-preview" data-voice="Jordan">▶ Preview voice</button></div><div class="content-card voice-card"><div class="voice-art voice-a">A</div><div class="voice-tag">BRIGHT · EXPRESSIVE</div><h3>Alex</h3><p>An energetic, engaging voice for stories, interviews, and fresh ideas.</p><button class="voice-preview" data-voice="Alex">▶ Preview voice</button></div></div>
+        <div class="voice-note"> <span>✦</span><div><strong>Voice preview uses your browser's speech engine.</strong><p>Available voices depend on the browser and operating system. For production-grade generated audio, connect a dedicated Text-to-Speech provider.</p></div></div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-title-row"><div><div class="eyebrow">MAKE IT YOURS</div><h1>Settings<span class="purple">.</span></h1><p class="subheading">Manage your studio preferences.</p></div></div>
+        <div class="content-card settings-card"><h3>Workspace preferences</h3><div class="setting-row"><div><strong>Workspace name</strong><small>Your creator workspace label</small></div><input id="workspaceName" value="Creator workspace" /></div><div class="setting-row"><div><strong>Default conversation style</strong><small>Used when starting a new episode</small></div><select id="defaultTone"><option>Conversational</option><option>Educational</option><option>Inspirational</option><option>Storytelling</option><option>Professional</option></select></div><div class="setting-row"><div><strong>Motion effects</strong><small>Ambient animation and interface transitions</small></div><label class="switch"><input type="checkbox" id="motionToggle" checked><span></span></label></div><button class="primary-btn" id="saveSettings">Save preferences</button><p class="settings-feedback" id="settingsFeedback"></p></div>
+        <div class="content-card settings-card"><h3>AI connection</h3><p class="subheading">The project works in demo mode without an API key. Add a Gemini API key in your local <code>.env</code> file to enable real AI script generation.</p><div class="api-status"><span class="status-dot"></span> API key configured on server only — never enter secrets in this dashboard.</div></div>
+      </section>
+
+      <footer class="footer"><span>© 2026 PodcastCreator AI</span><span>Made for ideas worth hearing <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
